@@ -95,7 +95,7 @@ const Header = () => {
                     <li><a href="">Português (BR)</a></li>
                     <li><a href="">Français</a></li>
                     <li><a href="" className="active">Español</a></li>
-                    <li><a href="">Español (MX)</a></li>
+                    <li><a href="">Español (ES)</a></li>
                     <li><a href="">Italiano</a></li>
                     <li><a href="">日本語</a></li>
                     <li><a href="">한국어</a></li>
